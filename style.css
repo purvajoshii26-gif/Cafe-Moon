@@ -1,0 +1,293 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color:#F5E6D3;
+  font-family: 'Lato', sans-serif;
+  color: #5a4436;
+}
+
+
+header {
+  background-color: #3B2A1F;
+  padding: 15px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#F5E6D3;
+}
+
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 0px;
+  position: relative;
+  z-index: 2;
+  padding: 10px;
+}
+
+nav a {
+  color: var(--beige);
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 0.03em;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover { opacity: 1; }
+
+.brand-title {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(42px);
+  color: var(--beige);
+  margin: 0;
+  position: absolute;
+  z-index: 2;
+  text-align: left;
+}
+
+.banner img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.about {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1080px;
+  margin: 20px auto 90px;
+  padding: 0 40px;
+}
+
+.about-copy .eyebrow-line {
+  width: 55px;
+  height: 3px;
+  background-color: #6F4E37;
+  margin-bottom: 18px;
+}
+
+.about-copy h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #6F4E37;
+  margin: 0 0 22px;
+}
+
+.about-copy p {
+  font-size: 16px;
+  line-height: 1.75;
+  max-width: 46ch;
+  margin: 0 0 16px;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+  box-shadow: 0 20px 40px rgba(36, 22, 17, 0.25);
+}
+
+.about-image::after {
+  content: "";
+  position: absolute;
+  bottom: -18px;
+  left: -18px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.specials-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #F5E6D3;
+}
+
+.specials-section h2 {
+  font-size: 30px;
+  color: #6F4E37;
+  margin-bottom: 30px;
+}
+
+.specials-item {
+  display: inline-block;
+  width: 220px;
+  margin: 20px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(111, 78, 55, 0.2);
+  padding: 20px;
+}
+
+.specials-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.menu-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #F5E6D3;
+}
+
+.menu-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  color: #6F4E37;
+  margin-bottom: 30px;
+}
+
+.menu-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #C97B4A;
+  margin: 20px 0;
+}
+
+.menu-item {
+  display: inline-block;
+  font-family:'lato', sans-serif;
+  font-weight:700;
+  width: 220px;
+  margin: 20px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(111, 78, 55, 0.2);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-8px);
+}
+
+
+.menu-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.dish-name {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #3B2A1F;
+}
+
+.price {
+  font-family:'lato', sans-serif;
+  font-style:italic;
+  color: #6F4E37;
+}
+
+button {
+  background-color: #D4A056;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border: none;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #C97B4A;
+}
+
+.reviews {
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  background: #f8f3ed;
+}
+
+.reviews h2 {
+  color: #493126;
+  margin-bottom: 30px;
+}
+
+.review-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.review {
+  background: white;
+  padding: 60px 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #00000015;
+}
+
+.review h3 {
+  color: #493126;
+}
+
+.stars {
+  color: #c49a58;
+  font-size: 20px;
+}
+
+.review p {
+  line-height: 1.5;
+}
+
+footer {
+  background-color: #3B2A1F;
+  padding: 20px;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+  text-decoration: underline;
+  margin: 0 8px;
+}
+
+footer p {
+  color: white;
+  margin-top: 10px;
+}
+
+@media (max-width: 760px) {
+  .about {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .food-strip img {
+    width: 110px;
+    height: 110px;
+  }
+  nav { gap: 20px; flex-wrap: wrap; }
+}
+
